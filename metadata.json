@@ -1,0 +1,6 @@
+{
+  "name": "ApexForge 3D",
+  "description": "Interactive 2D-to-3D race track creator and GLB prop studio with freehand circuit drawing, procedural GLB models, flexible day/night lighting, and test-drive mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
